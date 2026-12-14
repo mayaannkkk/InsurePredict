@@ -6,9 +6,7 @@ An end-to-end Machine Learning web application that predicts the estimated healt
 
 ## 🚀 Live Demo
 
-🌐 **Application:** http://52.5.22.207:8000/
-
-📌 **API Docs (Swagger):** http://52.5.22.207:8000/docs
+🌐 **Application:** https://insurepredict-1ixv.onrender.com/
 
 ---
 
